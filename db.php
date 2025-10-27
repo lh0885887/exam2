@@ -2,7 +2,7 @@
 
 
 
-
+// Reminder that db configuration is for MAMP, not XAMPP.
 function db()
 {
     $DB_HOSTNAME = '127.0.0.1'; // changed from localhost, and db was found.
